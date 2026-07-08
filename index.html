@@ -1,0 +1,2888 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maison_e_viora | Premium Handmade Crochet</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #4A9FB5;
+            --secondary: #6BB3C9;
+            --accent: #8B7355;
+            --light: #F5F1E8;
+            --white: #FFFFFF;
+            --text: #333333;
+            --gold: #D4AF37;
+            --cream: #FFFAF0;
+            --beige: #F5E6D3;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background-color: var(--cream);
+            line-height: 1.6;
+        }
+
+        /* SMOOTH TRANSITIONS */
+        * {
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(245, 241, 232, 0.95));
+            border-bottom: 1px solid rgba(74, 159, 181, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 4px 16px rgba(74, 159, 181, 0.12);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+            cursor: pointer;
+            flex: 1;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo-mark {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-title {
+            font-size: 22px;
+            font-weight: 700;
+            color: #4A9FB5;
+            letter-spacing: 1px;
+            line-height: 1;
+            font-style: italic;
+        }
+
+        .logo-subtitle {
+            font-size: 11px;
+            color: #999;
+            font-style: italic;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            margin-top: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 2rem;
+            flex: 1;
+            justify-content: center;
+        }
+
+        nav a, nav button {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            background: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        nav button:hover {
+            background-color: #F0E5D8;
+            color: var(--primary);
+        }
+
+        .header-icons {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            flex: 1;
+            justify-content: flex-end;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            color: #4A9FB5;
+            position: relative;
+            transition: all 0.3s ease;
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background-color: rgba(74, 159, 181, 0.08);
+        }
+
+        .icon-btn:hover {
+            transform: scale(1.12);
+            background-color: rgba(74, 159, 181, 0.15);
+            box-shadow: 0 4px 12px rgba(74, 159, 181, 0.15);
+        }
+
+        .badge {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: linear-gradient(135deg, #4A9FB5, #6BB3C9);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(74, 159, 181, 0.4);
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--beige) 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212,165,116,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-style: italic;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .hero-tagline {
+            font-size: 24px;
+            color: var(--text);
+            margin-bottom: 1.5rem;
+            font-weight: 300;
+        }
+
+        .hero-subtitle {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.8;
+        }
+
+        .hero-btn {
+            background: linear-gradient(135deg, #4A9FB5, #6BB3C9);
+            color: white;
+            padding: 16px 48px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 8px 24px rgba(74, 159, 181, 0.35);
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(74, 159, 181, 0.45);
+        }
+
+        .hero-btn:active {
+            transform: translateY(-2px);
+        }
+
+        /* SECTION */
+        .section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        .section-title {
+            font-size: 48px;
+            color: #4A9FB5;
+            text-align: center;
+            margin-bottom: 3.5rem;
+            font-style: italic;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #4A9FB5, #2D6B81);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* PRODUCTS GRID */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border: 1px solid #E8DCC8;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .product-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(74, 159, 181, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            pointer-events: none;
+            border-radius: 20px;
+            z-index: 1;
+        }
+
+        .product-card:hover {
+            transform: translateY(-16px);
+            box-shadow: 0 20px 48px rgba(74, 159, 181, 0.18);
+            border-color: #4A9FB5;
+        }
+
+        .product-card:hover::before {
+            opacity: 1;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+
+        .product-info {
+            padding: 2rem;
+        }
+
+        .product-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #E8F4F8, #D4EBF2);
+            color: #4A9FB5;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-description {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .product-colors {
+            margin-bottom: 1.5rem;
+        }
+
+        .product-colors label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .color-options {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .color-btn {
+            padding: 8px 16px;
+            border: 2px solid #E8DCC8;
+            background: white;
+            border-radius: 8px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .color-btn:hover {
+            border-color: var(--primary);
+            background-color: #F5F1E8;
+        }
+
+        .color-btn.active {
+            border-color: var(--primary);
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .product-price {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #4A9FB5, #2D6B81);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .product-buttons {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 12px 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4A9FB5, #6BB3C9);
+            color: white;
+            box-shadow: 0 6px 16px rgba(74, 159, 181, 0.3);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(74, 159, 181, 0.4);
+        }
+
+        .btn-primary:active {
+            transform: translateY(-1px);
+        }
+
+        /* FILTERS */
+        .filters {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid #E8DCC8;
+        }
+
+        .filter-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .filter-group input,
+        .filter-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #E8DCC8;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            background-color: var(--white);
+        }
+
+        .filter-group input:focus,
+        .filter-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(139,115,85,0.1);
+        }
+
+        .category-buttons {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .cat-btn {
+            padding: 10px 20px;
+            border: 2px solid #E8DCC8;
+            background: white;
+            border-radius: 25px;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #666;
+        }
+
+        .cat-btn:hover {
+            border-color: #4A9FB5;
+            background-color: rgba(74, 159, 181, 0.08);
+            color: #4A9FB5;
+        }
+
+        .cat-btn.active {
+            background: linear-gradient(135deg, #4A9FB5, #6BB3C9);
+            color: white;
+            border-color: #4A9FB5;
+            box-shadow: 0 6px 16px rgba(74, 159, 181, 0.3);
+        }
+
+        /* CART SIDEBAR */
+        .cart-sidebar {
+            position: fixed;
+            right: 0;
+            top: 0;
+            width: 420px;
+            height: 100vh;
+            background: var(--white);
+            box-shadow: -4px 0 20px rgba(0,0,0,0.1);
+            z-index: 100;
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-sidebar.open {
+            transform: translateX(0);
+        }
+
+        .cart-header {
+            padding: 2.5rem;
+            border-bottom: 1px solid rgba(74, 159, 181, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(135deg, #F5F9FB, #F0F7FA);
+        }
+
+        .cart-header h2 {
+            font-size: 24px;
+            color: #4A9FB5;
+            font-style: italic;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--text);
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            border-radius: 50%;
+        }
+
+        .close-btn:hover {
+            background-color: #F5F1E8;
+        }
+
+        .cart-items {
+            flex: 1;
+            overflow-y: auto;
+            padding: 2rem;
+        }
+
+        .cart-item {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            display: flex;
+            gap: 1.5rem;
+            border: 1px solid #E8DCC8;
+        }
+
+        .cart-item-img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .cart-item-details {
+            flex: 1;
+        }
+
+        .cart-item-details h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .cart-item-details p {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 0.75rem;
+        }
+
+        .cart-item-price {
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1rem;
+        }
+
+        .quantity-control {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 12px;
+        }
+
+        .quantity-btn {
+            width: 28px;
+            height: 28px;
+            border: 1px solid #E8DCC8;
+            background: white;
+            cursor: pointer;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .quantity-btn:hover {
+            background-color: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        .cart-footer {
+            padding: 2rem;
+            border-top: 2px solid #E8DCC8;
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            font-size: 18px;
+            color: var(--primary);
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, #4A9FB5, #6BB3C9);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            box-shadow: 0 8px 24px rgba(74, 159, 181, 0.35);
+        }
+
+        .checkout-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 32px rgba(74, 159, 181, 0.45);
+        }
+
+        .checkout-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* MODAL */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 101;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal.open {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 16px;
+            max-width: 450px;
+            width: 90%;
+            position: relative;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--text);
+            transition: all 0.3s ease;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .modal-close:hover {
+            background-color: #F5F1E8;
+        }
+
+        .modal h2 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            color: var(--text);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #E8DCC8;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background-color: var(--white);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(139,115,85,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+        }
+
+        /* FILE INPUT */
+        .file-input-wrapper {
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .file-input-wrapper input[type=file] {
+            position: absolute;
+            left: -9999px;
+        }
+
+        .file-input-label {
+            display: block;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            border: 2px dashed #E8DCC8;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+            font-weight: 700;
+            color: var(--primary);
+            transition: all 0.3s ease;
+            font-size: 13px;
+        }
+
+        .file-input-label:hover {
+            border-color: var(--primary);
+            background-color: #F5F1E8;
+        }
+
+        /* ADMIN PANEL */
+        .admin-panel {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .admin-form {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid #E8DCC8;
+        }
+
+        .admin-form h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .admin-products {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            padding: 2.5rem;
+            border-radius: 16px;
+            border: 1px solid #E8DCC8;
+        }
+
+        .admin-products h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .product-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-height: 700px;
+            overflow-y: auto;
+        }
+
+        .product-list::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        .product-list::-webkit-scrollbar-track {
+            background: #E8DCC8;
+            border-radius: 10px;
+        }
+
+        .product-list::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 10px;
+        }
+
+        .product-item {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .product-item:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: translateX(4px);
+        }
+
+        .product-item-info h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-item-info p {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .admin-btn {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .admin-btn-edit {
+            background-color: #FCD34D;
+            color: #333;
+        }
+
+        .admin-btn-edit:hover {
+            background-color: #FBBF24;
+            transform: translateY(-2px);
+        }
+
+        .admin-btn-delete {
+            background-color: #EF4444;
+            color: white;
+        }
+
+        .admin-btn-delete:hover {
+            background-color: #DC2626;
+            transform: translateY(-2px);
+        }
+
+        .admin-btn-toggle {
+            background: linear-gradient(135deg, #3B82F6, #2563EB);
+            color: white;
+            font-size: 10px;
+        }
+
+        .admin-btn-toggle:hover {
+            transform: translateY(-2px);
+        }
+
+        /* BUY NOW BUTTON */
+        .btn-buy-now {
+            background: linear-gradient(135deg, var(--gold), #B8941F);
+            color: white;
+            box-shadow: 0 6px 16px rgba(212, 175, 55, 0.35);
+        }
+
+        .btn-buy-now:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 28px rgba(212, 175, 55, 0.45);
+        }
+
+        .btn-buy-now:active {
+            transform: translateY(-1px);
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        /* INSTAGRAM / SOCIAL LINKS */
+        .instagram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 700;
+            transition: all 0.3s ease;
+        }
+
+        .instagram-link:hover {
+            color: var(--gold);
+            transform: translateX(3px);
+        }
+
+        .ig-icon {
+            flex-shrink: 0;
+        }
+
+        .footer-section .instagram-link {
+            color: rgba(255,255,255,0.9);
+        }
+
+        .footer-section .instagram-link:hover {
+            color: white;
+        }
+
+        /* ADMIN DASHBOARD STATS */
+        .admin-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            border: 1px solid #E8DCC8;
+            border-radius: 16px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 26px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--primary), #2D6B81);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.4rem;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 700;
+        }
+
+        /* ADMIN PRODUCT ORDER / FEATURE CONTROLS */
+        .admin-card-controls {
+            display: flex;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .admin-btn-order {
+            background-color: #E8DCC8;
+            color: var(--primary);
+            flex: 0 0 auto;
+            padding: 8px 14px;
+        }
+
+        .admin-btn-order:hover {
+            background-color: #DDD0B8;
+            transform: translateY(-2px);
+        }
+
+        .admin-btn-feature {
+            background-color: #F5F1E8;
+            color: var(--accent);
+            flex: 1;
+        }
+
+        .admin-btn-feature.active {
+            background: linear-gradient(135deg, var(--gold), #B8941F);
+            color: white;
+        }
+
+        .admin-btn-feature:hover {
+            transform: translateY(-2px);
+        }
+
+        /* ADMIN SETTINGS SECTIONS */
+        .settings-card {
+            background: linear-gradient(135deg, var(--cream), var(--beige));
+            padding: 3rem;
+            border-radius: 16px;
+            border: 1px solid #E8DCC8;
+            margin-bottom: 2.5rem;
+        }
+
+        .settings-card h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        /* FOOTER */
+        footer {
+            background: linear-gradient(135deg, #2D6B81, #4A9FB5);
+            color: white;
+            padding: 4rem 2rem 2rem;
+            margin-top: 6rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(107, 179, 201, 0.1), transparent),
+                        radial-gradient(circle at 80% 80%, rgba(74, 159, 181, 0.1), transparent);
+            pointer-events: none;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: white;
+            margin-left: 4px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            padding-top: 2rem;
+            text-align: center;
+            font-size: 13px;
+            color: rgba(255,255,255,0.8);
+            letter-spacing: 0.5px;
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .page {
+            animation: fadeInUp 0.5s ease;
+        }
+
+        /* IMAGE PREVIEW */
+        .image-preview {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+
+        .image-preview img {
+            max-width: 150px;
+            max-height: 150px;
+            border-radius: 10px;
+            border: 2px solid var(--primary);
+            box-shadow: 0 4px 12px rgba(139,115,85,0.2);
+        }
+
+        .image-preview-remove {
+            margin-top: 1rem;
+            padding: 8px 16px;
+            background-color: #EF4444;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .image-preview-remove:hover {
+            background-color: #DC2626;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1024px) {
+            .admin-panel {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav {
+                order: 3;
+                width: 100%;
+                flex-direction: column;
+                gap: 0.5rem;
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero-tagline {
+                font-size: 18px;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+                gap: 1.5rem;
+            }
+
+            .cart-sidebar {
+                width: 100%;
+            }
+
+            .section {
+                padding: 3rem 1rem;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .filters {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .instagram-link {
+                justify-content: center;
+            }
+
+            .admin-stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .product-buttons {
+                flex-direction: column;
+            }
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 3rem 2rem;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .confirmation-dialog {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 102;
+        }
+
+        .confirmation-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: slideUp 0.4s ease;
+        }
+
+        .confirmation-box h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 18px;
+        }
+
+        .confirmation-box p {
+            color: #666;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .confirmation-actions {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .confirmation-actions button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .confirm-yes {
+            background-color: #EF4444;
+            color: white;
+        }
+
+        .confirm-yes:hover {
+            background-color: #DC2626;
+            transform: translateY(-2px);
+        }
+
+        .confirm-no {
+            background-color: #E8DCC8;
+            color: var(--primary);
+        }
+
+        .confirm-no:hover {
+            background-color: #D4C4B0;
+        }
+
+        .success-message {
+            background: linear-gradient(135deg, #DBEAFE, #BAE6FD);
+            color: var(--primary);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-weight: 700;
+            border-left: 4px solid var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <button class="logo" onclick="showPage('home')" style="border: none; background: none; padding: 0;">
+                <div class="logo-mark">
+                    <svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Wreath circle -->
+                        <path d="M 25 8 Q 32 8 38 14 Q 44 20 44 25 Q 44 30 38 36 Q 32 42 25 42 Q 18 42 12 36 Q 6 30 6 25 Q 6 20 12 14 Q 18 8 25 8" 
+                              stroke="#4A9FB5" stroke-width="0.8" fill="none" stroke-linecap="round"/>
+                        <!-- Decorative wreath dots -->
+                        <circle cx="25" cy="10" r="0.6" fill="#4A9FB5"/>
+                        <circle cx="40" cy="25" r="0.6" fill="#4A9FB5"/>
+                        <circle cx="25" cy="40" r="0.6" fill="#4A9FB5"/>
+                        <circle cx="10" cy="25" r="0.6" fill="#4A9FB5"/>
+                        <!-- M letter -->
+                        <line x1="18" y1="32" x2="18" y2="18" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+                        <path d="M 18 18 L 25 26 L 32 18" stroke="#333" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                        <line x1="32" y1="18" x2="32" y2="32" stroke="#333" stroke-width="1.5" stroke-linecap="round"/>
+                        <!-- Crochet hook -->
+                        <path d="M 26 26 Q 28 28 28 31" stroke="#4A9FB5" stroke-width="1" stroke-linecap="round" fill="none"/>
+                        <circle cx="28" cy="31" r="0.8" fill="#4A9FB5"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-title">Maison e voira</span>
+                    <span class="logo-subtitle">Forming a legacy</span>
+                </div>
+            </button>
+            <nav>
+                <button onclick="showPage('home')">Home</button>
+                <button onclick="showPage('products')">Products</button>
+                <button onclick="showPage('gallery')">Gallery</button>
+                <button onclick="showPage('contact')">Contact</button>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn" onclick="toggleCart()" title="Shopping Cart">
+                    🛒
+                    <span class="badge" id="cartBadge" style="display:none;">0</span>
+                </button>
+                <button class="icon-btn" onclick="toggleWishlist()" title="Wishlist">
+                    ❤️
+                    <span class="badge" id="wishlistBadge" style="display:none;">0</span>
+                </button>
+                <button class="icon-btn" id="adminToggle" onclick="toggleAdminLogin()" style="display:block;" title="Admin">⚙️</button>
+                <button class="icon-btn" id="adminLogout" onclick="logoutAdmin()" style="display:none;" title="Logout">🚪</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main id="mainContent">
+        <!-- HOME PAGE -->
+        <div id="homePage" class="page">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 id="heroTitle">Handmade with Love</h1>
+                    <p class="hero-tagline" id="heroTagline">Crafted Stitch by Stitch</p>
+                    <p class="hero-subtitle" id="heroSubtitle">Welcome to Maison_e_viora, where each piece is a labor of love. From delicate crochet flowers to luxurious bags, every item is handcrafted with care and premium materials.</p>
+                    <button class="hero-btn" onclick="showPage('products')">Explore Collection</button>
+                </div>
+            </section>
+
+            <section class="section" style="background-color: var(--white);">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="products-grid" id="featuredProducts"></div>
+            </section>
+
+            <section class="section" style="background: linear-gradient(135deg, var(--cream), var(--beige));">
+                <h2 class="section-title">About Maison_e_viora</h2>
+                <div style="max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+                    <div>
+                        <p id="aboutText1" style="font-size: 16px; line-height: 1.8; margin-bottom: 1.5rem; color: #555;">
+                            Maison_e_viora is dedicated to creating exceptional handmade crochet pieces that bring joy and beauty into your life. Each item is meticulously crafted using premium materials and traditional crochet techniques.
+                        </p>
+                        <p id="aboutText2" style="font-size: 16px; line-height: 1.8; color: #555;">
+                            From custom orders to ready-made collections, we believe in the power of handmade craftsmanship and the stories behind each stitch.
+                        </p>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #FFF3E0, #FFE5CC); padding: 3rem; border-radius: 16px; text-align: center; box-shadow: 0 8px 24px rgba(0,0,0,0.1);">
+                        <div style="font-size: 56px; font-weight: 700; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 0.5rem;">100%</div>
+                        <p style="color: #555; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; font-size: 13px;">Handmade with Love & Care</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Customer Reviews</h2>
+                <div class="products-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div style="background: var(--white); padding: 2.5rem; border-radius: 16px; border: 1px solid #E8DCC8; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                        <div style="color: #FCD34D; font-size: 20px; margin-bottom: 1.5rem;">★★★★★</div>
+                        <p style="color: #555; margin-bottom: 1.5rem; font-size: 15px; line-height: 1.8;">"The crochet flowers and bags are absolutely stunning! Each piece shows incredible attention to detail and craftsmanship."</p>
+                        <p style="font-weight: 700; color: var(--text);">— Aisha M.</p>
+                    </div>
+                    <div style="background: var(--white); padding: 2.5rem; border-radius: 16px; border: 1px solid #E8DCC8; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                        <div style="color: #FCD34D; font-size: 20px; margin-bottom: 1.5rem;">★★★★★</div>
+                        <p style="color: #555; margin-bottom: 1.5rem; font-size: 15px; line-height: 1.8;">"Worth every penny! The quality is exceptional and the custom work exceeded my expectations."</p>
+                        <p style="font-weight: 700; color: var(--text);">— Fatima K.</p>
+                    </div>
+                    <div style="background: var(--white); padding: 2.5rem; border-radius: 16px; border: 1px solid #E8DCC8; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                        <div style="color: #FCD34D; font-size: 20px; margin-bottom: 1.5rem;">★★★★★</div>
+                        <p style="color: #555; margin-bottom: 1.5rem; font-size: 15px; line-height: 1.8;">"Perfect gift! The wrapping, the product quality, and the customer service were all excellent."</p>
+                        <p style="font-weight: 700; color: var(--text);">— Sarah L.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- PRODUCTS PAGE -->
+        <div id="productsPage" class="page" style="display:none;">
+            <section class="section">
+                <h2 class="section-title">Our Collection</h2>
+                
+                <div class="filters">
+                    <div class="filter-group">
+                        <label>Search Products</label>
+                        <input type="text" id="searchInput" placeholder="Search..." onkeyup="filterProducts()">
+                    </div>
+                    <div class="filter-group">
+                        <label>Category</label>
+                        <div class="category-buttons" id="categoryButtons"></div>
+                    </div>
+                    <div class="filter-group">
+                        <label>Price Range</label>
+                        <input type="range" id="minPrice" min="500" max="5000" value="500" onchange="filterProducts()">
+                        <input type="range" id="maxPrice" min="500" max="5000" value="5000" onchange="filterProducts()">
+                        <p id="priceDisplay" style="margin-top: 1rem; font-size: 12px; font-weight: 700;">PKR 500 - PKR 5000</p>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="productsGrid"></div>
+            </section>
+        </div>
+
+        <!-- GALLERY PAGE -->
+        <div id="galleryPage" class="page" style="display:none;">
+            <section class="section">
+                <h2 class="section-title">Gallery</h2>
+                <p style="text-align: center; color: #666; margin-bottom: 3rem; font-size: 15px;">A beautiful collection of our handmade creations</p>
+                <div class="products-grid" id="galleryGrid"></div>
+            </section>
+        </div>
+
+        <!-- CONTACT PAGE -->
+        <div id="contactPage" class="page" style="display:none;">
+            <section class="section">
+                <h2 class="section-title">Get in Touch</h2>
+                <div style="max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;">
+                    <div>
+                        <h3 style="font-size: 20px; font-weight: 700; color: var(--primary); margin-bottom: 2.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Contact Information</h3>
+                        <div style="margin-bottom: 2.5rem;">
+                            <h4 style="font-weight: 700; color: var(--text); margin-bottom: 0.75rem;">Instagram</h4>
+                            <a href="https://instagram.com/maison_e_viora" target="_blank" rel="noopener noreferrer" class="instagram-link js-instagram-link">
+                                <svg class="ig-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/>
+                                    <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/>
+                                    <circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/>
+                                </svg>
+                                <span class="js-instagram-text">@maison_e_viora</span>
+                            </a>
+                        </div>
+                        <div style="margin-bottom: 2.5rem;">
+                            <h4 style="font-weight: 700; color: var(--text); margin-bottom: 0.75rem;">Email</h4>
+                            <a href="mailto:info@maisonseviora.com" class="js-email-link" style="color: var(--primary); text-decoration: none; font-weight: 700;">info@maisonseviora.com</a>
+                        </div>
+                        <div>
+                            <h4 style="font-weight: 700; color: var(--text); margin-bottom: 0.75rem;">Facebook</h4>
+                            <a href="#" target="_blank" rel="noopener noreferrer" class="js-facebook-link" style="color: var(--primary); text-decoration: none; font-weight: 700;">Maison_e_viora</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 20px; font-weight: 700; color: var(--primary); margin-bottom: 2.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Quick Message</h3>
+                        <form onsubmit="sendMessage(event)">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="Your Message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="hero-btn" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- ADMIN PAGE -->
+        <div id="adminPage" class="page" style="display:none;">
+            <section class="section">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem;">
+                    <h2 class="section-title" style="margin-bottom: 0;">Admin Dashboard</h2>
+                    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                        <button class="btn btn-primary" onclick="showAddProductModal()" style="width: auto;">+ Add Product</button>
+                        <button class="btn" style="width: auto; background-color: #E8DCC8; color: var(--primary);" onclick="exportData()">⬇️ Export Data</button>
+                        <button class="btn" style="width: auto; background-color: #E8DCC8; color: var(--primary);" onclick="triggerImport()">⬆️ Import Data</button>
+                        <input type="file" id="importFileInput" accept=".json,application/json" style="display:none;" onchange="importData(event)">
+                        <button class="btn" style="width: auto; background-color: #E8DCC8; color: var(--primary);" onclick="showAdminSettings()">Settings</button>
+                    </div>
+                </div>
+
+                <div class="admin-stats" id="adminStats"></div>
+
+                <div style="margin-bottom: 2rem;">
+                    <h3 style="color: var(--primary); font-size: 18px; font-weight: 700; margin-bottom: 1.5rem;">Product Management (<span id="adminProductCount">0</span> products)</h3>
+                </div>
+
+                <div class="products-grid" id="adminProductsGrid" style="grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));">
+                    <!-- Products will be rendered here -->
+                </div>
+            </section>
+        </div>
+
+        <!-- ADMIN SETTINGS PAGE -->
+        <div id="adminSettingsPage" class="page" style="display:none;">
+            <section class="section">
+                <h2 class="section-title">Admin Settings</h2>
+                <div style="max-width: 600px; margin: 0 auto;">
+
+                    <div class="settings-card">
+                        <h3>Change Admin Password</h3>
+                        <form onsubmit="changeAdminPassword(event)">
+                            <div class="form-group">
+                                <label>Current Password *</label>
+                                <input type="password" id="currentPassword" required>
+                            </div>
+                            <div class="form-group">
+                                <label>New Password *</label>
+                                <input type="password" id="newPassword" required minlength="6">
+                                <p style="font-size: 12px; color: #666; margin-top: 0.5rem;">Minimum 6 characters</p>
+                            </div>
+                            <div class="form-group">
+                                <label>Confirm New Password *</label>
+                                <input type="password" id="confirmPassword" required minlength="6">
+                            </div>
+                            <button type="submit" class="hero-btn" style="width: 100%; margin-top: 1rem;">Update Password</button>
+                        </form>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3>Homepage Text</h3>
+                        <form onsubmit="saveSiteContentForm(event)">
+                            <div class="form-group">
+                                <label>Hero Title *</label>
+                                <input type="text" id="settingHeroTitle" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Hero Tagline *</label>
+                                <input type="text" id="settingHeroTagline" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Hero Subtitle *</label>
+                                <textarea id="settingHeroSubtitle" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>About Paragraph 1 *</label>
+                                <textarea id="settingAboutText1" rows="3" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label>About Paragraph 2 *</label>
+                                <textarea id="settingAboutText2" rows="3" required></textarea>
+                            </div>
+                            <button type="submit" class="hero-btn" style="width: 100%; margin-top: 1rem;">Save Homepage Text</button>
+                        </form>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3>Contact & Social Media</h3>
+                        <form onsubmit="saveContactInfoForm(event)">
+                            <div class="form-group">
+                                <label>Instagram Profile URL *</label>
+                                <input type="url" id="settingInstagramUrl" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Instagram Handle (display text) *</label>
+                                <input type="text" id="settingInstagramHandle" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" id="settingEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Facebook Label</label>
+                                <input type="text" id="settingFacebookLabel">
+                            </div>
+                            <div class="form-group">
+                                <label>Facebook URL</label>
+                                <input type="url" id="settingFacebookUrl">
+                            </div>
+                            <button type="submit" class="hero-btn" style="width: 100%; margin-top: 1rem;">Save Contact & Social Info</button>
+                        </form>
+                    </div>
+
+                    <button class="btn" style="width: 100%; margin-top: 1rem; background-color: #E8DCC8; color: var(--primary);" onclick="showPage('admin')">Back to Dashboard</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Maison_e_viora</h4>
+                <p style="color: rgba(255,255,255,0.85); font-size: 14px; line-height: 1.8;">Premium handmade crochet pieces, crafted stitch by stitch with love and care.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('products')">Products</a></li>
+                    <li><a href="#" onclick="showPage('gallery')">Gallery</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:info@maisonseviora.com" class="js-email-link">info@maisonseviora.com</a></li>
+                    <li><a href="#" target="_blank" rel="noopener noreferrer" class="js-facebook-link">Maison_e_viora</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <a href="https://instagram.com/maison_e_viora" target="_blank" rel="noopener noreferrer" class="instagram-link js-instagram-link">
+                    <svg class="ig-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/>
+                        <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/>
+                        <circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/>
+                    </svg>
+                    <span class="js-instagram-text">@maison_e_viora</span>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="footerYear"></span> Maison_e_viora. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-btn" onclick="toggleCart()">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">PKR 0</span>
+            </div>
+            <button class="checkout-btn" onclick="checkoutInstagram()" id="checkoutBtn">Order via Instagram</button>
+        </div>
+    </div>
+
+    <!-- MODALS -->
+    <div class="modal" id="adminLoginModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="toggleAdminLogin()">✕</button>
+            <h2>Admin Login</h2>
+            <form onsubmit="loginAdmin(event)">
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="adminPassword" placeholder="Enter admin password" required>
+                </div>
+                <button type="submit" class="hero-btn" style="width: 100%;">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 1.5rem; font-size: 12px; color: #666;">Contact admin if password forgotten</p>
+        </div>
+    </div>
+
+    <!-- PRODUCT MODAL (Add/Edit) -->
+    <div class="modal" id="productModal">
+        <div class="modal-content" style="max-width: 500px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" onclick="closeProductModal()">✕</button>
+            <h2 id="productModalTitle">Add New Product</h2>
+            <form onsubmit="saveProduct(event)">
+                <div class="form-group">
+                    <label>Product Name *</label>
+                    <input type="text" id="modalProductName" required>
+                </div>
+                <div class="form-group">
+                    <label>Category *</label>
+                    <select id="modalProductCategory" required>
+                        <option value="flowers">Flowers</option>
+                        <option value="pouches">Pouches & Bags</option>
+                        <option value="clothing">Clothing</option>
+                        <option value="accessories">Accessories</option>
+                        <option value="baby">Baby Items</option>
+                        <option value="custom">Custom Orders</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Price (PKR) *</label>
+                    <input type="number" id="modalProductPrice" min="500" max="5000" required>
+                </div>
+                <div class="form-group">
+                    <label>Colors (comma separated) *</label>
+                    <input type="text" id="modalProductColors" placeholder="e.g., Red, Blue, Green" required>
+                </div>
+                <div class="form-group">
+                    <label>Description *</label>
+                    <textarea id="modalProductDescription" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Product Video URL (optional)</label>
+                    <input type="text" id="modalProductVideo" placeholder="e.g., a YouTube or direct .mp4 link">
+                </div>
+                <div class="form-group">
+                    <label>Product Image *</label>
+                    <div class="file-input-wrapper">
+                        <input type="file" id="modalProductImage" accept="image/*" onchange="previewModalImage()">
+                        <label for="modalProductImage" class="file-input-label">📸 Click to upload image</label>
+                    </div>
+                    <div id="modalImagePreview" style="margin-top: 1.5rem; text-align: center; display: none;">
+                        <img id="modalPreviewImg" style="max-width: 150px; max-height: 150px; border-radius: 10px; border: 2px solid var(--primary); box-shadow: 0 4px 12px rgba(139,115,85,0.2);">
+                        <button type="button" class="image-preview-remove" onclick="clearModalImagePreview()">Remove Image</button>
+                    </div>
+                </div>
+                <div class="form-group" style="display: flex; align-items: center; gap: 0.75rem;">
+                    <input type="checkbox" id="modalProductFeatured" style="width: auto;">
+                    <label for="modalProductFeatured" style="margin: 0;">Feature this product on homepage</label>
+                </div>
+                <button type="submit" class="hero-btn" style="width: 100%; margin-top: 1rem;" id="modalSubmitBtn">Add Product</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- CONFIRMATION DIALOG -->
+    <div id="confirmationDialog" class="confirmation-dialog" style="display: none;">
+        <div class="confirmation-box">
+            <h3 id="confirmTitle">Confirm Action</h3>
+            <p id="confirmMessage">Are you sure?</p>
+            <div class="confirmation-actions">
+                <button class="confirm-no" onclick="closeConfirmation()">Cancel</button>
+                <button class="confirm-yes" id="confirmYesBtn" onclick="executeConfirmation()">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================
+         FIREBASE SDK (loaded from Google's CDN)
+         This gives the page access to Firestore, the shared online
+         database that replaces localStorage for product data.
+         ================================================================ -->
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+    <!-- SCRIPTS -->
+    <script>
+        // =====================================================================
+        // NOTE ON SECURITY: This site now stores its shared data (products,
+        // homepage text, contact info) in Firestore instead of localStorage,
+        // so every visitor sees the same data. The admin "login" is still a
+        // client-side password check (hashed, not plaintext) — it raises the
+        // bar against casual snooping, but a technically determined visitor
+        // can still read the JS or call Firestore directly. If you need real
+        // protection against unauthorized writes, add Firebase Authentication
+        // and lock down the Firestore security rules to authenticated admins
+        // only (see the setup notes below).
+        // =====================================================================
+
+        // =====================================================================
+        // 🔥 FIREBASE CONFIGURATION — PASTE YOUR PROJECT KEYS HERE
+        // =====================================================================
+        // 1. Go to https://console.firebase.google.com and create a project
+        //    (or use an existing one).
+        // 2. In the project, click "Build > Firestore Database" and click
+        //    "Create database" (start in test mode is fine to begin with).
+        // 3. Click the gear icon > Project settings > scroll to "Your apps" >
+        //    click the </> (web) icon to register a web app.
+        // 4. Firebase will show you a firebaseConfig object — copy its values
+        //    into the object below, replacing the placeholder strings.
+        // 5. In Firestore > Rules, for a quick start you can use:
+        //        rules_version = '2';
+        //        service cloud.firestore {
+        //          match /databases/{database}/documents {
+        //            match /{document=**} {
+        //              allow read: if true;
+        //              allow write: if true;
+        //            }
+        //          }
+        //        }
+        //    NOTE: "allow write: if true" means anyone who finds your
+        //    Firestore endpoint could write to it directly (bypassing this
+        //    page's admin password), the same way anyone who found the old
+        //    localStorage could edit it in devtools. It's fine to launch
+        //    with, but for stronger protection later, add Firebase
+        //    Authentication and change these rules to check the visitor is
+        //    a signed-in admin.
+        // =====================================================================
+        const firebaseConfig = {
+            apiKey: "YOUR_API_KEY",
+            authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+            projectId: "YOUR_PROJECT_ID",
+            storageBucket: "YOUR_PROJECT_ID.appspot.com",
+            messagingSenderId: "YOUR_SENDER_ID",
+            appId: "YOUR_APP_ID"
+        };
+
+        // ---------------------------------------------------------------
+        // Guarded initialization. Two things used to be able to crash the
+        // *entire* inline script (not just the database features):
+        //   1. If the two <script src="...firebasejs..."> tags above ever
+        //      failed to load (offline, ad-blocker, corporate firewall,
+        //      bad CDN URL), `firebase` would be undefined here and calling
+        //      firebase.initializeApp(...) threw an uncaught ReferenceError
+        //      — which stopped every line after it in this <script> block,
+        //      including all the UI/cart/admin code below.
+        //   2. firebaseConfig still holding placeholder strings (like
+        //      "YOUR_API_KEY") would make Firestore calls fail later with a
+        //      confusing error instead of a clear one up front.
+        // Both cases are now caught here so the rest of the site (browsing,
+        // cart, etc.) still works even if the database can't connect.
+        // ---------------------------------------------------------------
+        let db = null;
+        let firebaseReady = false;
+
+        if (typeof firebase === 'undefined') {
+            console.error('Firebase SDK did not load — check your internet connection, ad-blocker, or that the firebasejs <script> tags in <head> point to a valid version.');
+        } else {
+            const isPlaceholder = Object.entries(firebaseConfig)
+                .some(([, value]) => typeof value === 'string' && value.startsWith('YOUR_'));
+
+            if (isPlaceholder) {
+                console.error('firebaseConfig still contains placeholder values (e.g. "YOUR_API_KEY"). Replace them with your real project credentials from the Firebase console: Project settings > General > Your apps > SDK setup and configuration.');
+            } else {
+                try {
+                    firebase.initializeApp(firebaseConfig);
+                    db = firebase.firestore();
+                    firebaseReady = true;
+                } catch (err) {
+                    console.error('Firebase failed to initialize:', err);
+                }
+            }
+        }
+
+        // Collection/doc layout in Firestore:
+        //   products/{productId}   -> one document per product
+        //   settings/site          -> { siteContent, contactInfo, adminPasswordHash }
+
+        // ===== SIMPLE HASHING (obfuscation, not cryptographic security) =====
+        function simpleHash(str) {
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = ((hash << 5) - hash) + str.charCodeAt(i);
+                hash |= 0;
+            }
+            return hash.toString(36);
+        }
+
+        // Hash of the default admin password. The plaintext password is never
+        // stored or displayed anywhere in this file.
+        const DEFAULT_ADMIN_HASH = '-1jkhzf';
+
+        // ===== DATA MANAGEMENT =====
+        // `products`, `siteContent`, `contactInfo` and `adminPasswordHash` now
+        // live in Firestore so every visitor sees the same data. The arrays
+        // below are only used ONCE, to seed a brand-new empty database with
+        // starter content — after that, Firestore is the source of truth.
+        const SEED_PRODUCTS = [
+            { name: 'Daisy Flower Pouch', category: 'pouches', price: 1500, colors: ['Green', 'Purple', 'White'], description: 'Adorable small pouch with hand-crocheted daisy flower attachment. Perfect for jewelry, coins, or small gifts.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EFlower Pouch%3C/text%3E%3C/svg%3E', soldOut: false, featured: true },
+            { name: 'Rose Crochet Bag', category: 'pouches', price: 3800, colors: ['Red', 'Beige', 'Cream'], description: 'Luxurious handmade crochet bag with realistic 3D rose design and gold handle. A statement piece!', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3ERose Bag%3C/text%3E%3C/svg%3E', soldOut: false, featured: true },
+            { name: 'Rainbow Striped Cardigan', category: 'clothing', price: 3500, colors: ['Multi-color', 'Pastel Mix'], description: 'Beautiful hand-crocheted cardigan with vibrant rainbow stripes. Comfortable and stylish for all seasons.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3ECardigan%3C/text%3E%3C/svg%3E', soldOut: false, featured: true },
+            { name: 'Flower Stem Pick Set', category: 'flowers', price: 900, colors: ['Assorted Colors'], description: 'Set of handmade crochet flower stems. Perfect for floral arrangements and home decor.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EFlower Stems%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Small Floral Pouches', category: 'pouches', price: 1200, colors: ['Pink', 'Yellow', 'Blue', 'Green'], description: 'Cute little pouches with drawstring, each decorated with a unique crochet flower. Set of 4.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EFloral Pouches%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Flower Crown Headpiece', category: 'accessories', price: 2200, colors: ['Pink', 'Cream', 'Mixed'], description: 'Delicate hand-crocheted flower crown. Perfect for special occasions, photoshoots, or everyday wear.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EFlower Crown%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Luxury Gold Pouch', category: 'pouches', price: 2000, colors: ['Gold', 'Cream'], description: 'Elegant gold fabric pouch with hand-crocheted black tassel. Perfect luxury gift item.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EGold Pouch%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Colorful Rose Collection', category: 'flowers', price: 750, colors: ['Red', 'Pink', 'Peach', 'Cream', 'Black'], description: 'Set of hand-crocheted roses in different colors. Standalone or use as decorative elements.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3ERose Set%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Flower Hair Accessory', category: 'accessories', price: 1800, colors: ['Pastel Mix', 'Vibrant Mix'], description: 'Handmade crochet flower garland perfect as hair accessory or decoration. Multiple color options.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EHair Accessory%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Baby Crochet Booties', category: 'baby', price: 1400, colors: ['Pink', 'Blue', 'Cream', 'Green'], description: 'Soft and cozy hand-crocheted baby booties. Safe, comfortable, and adorable for newborns.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EBaby Booties%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Premium Floral Shirt', category: 'clothing', price: 2800, colors: ['White', 'Cream'], description: 'Exquisite floral embroidered shirt with hand-stitched details. A luxurious everyday piece.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3EFloral Shirt%3C/text%3E%3C/svg%3E', soldOut: false, featured: false },
+            { name: 'Custom Gift Set', category: 'custom', price: 3200, colors: ['Custom Colors Available'], description: 'Design your own crochet gift set! Message us on Instagram for custom orders with your preferred items and colors.', image: 'data:image/svg+xml,%3Csvg width="300" height="300" xmlns="http://www.w3.org/2000/svg"%3E%3Crect fill="%23F5F1E8" width="300" height="300"/%3E%3Ctext x="50%25" y="50%25" font-size="16" font-weight="700" fill="%238B7355" text-anchor="middle" dominant-baseline="middle"%3ECustom Set%3C/text%3E%3C/svg%3E', soldOut: false, featured: false }
+        ];
+
+        const DEFAULT_SITE_CONTENT = {
+            heroTitle: 'Handmade with Love',
+            heroTagline: 'Crafted Stitch by Stitch',
+            heroSubtitle: 'Welcome to Maison_e_viora, where each piece is a labor of love. From delicate crochet flowers to luxurious bags, every item is handcrafted with care and premium materials.',
+            aboutText1: 'Maison_e_viora is dedicated to creating exceptional handmade crochet pieces that bring joy and beauty into your life. Each item is meticulously crafted using premium materials and traditional crochet techniques.',
+            aboutText2: 'From custom orders to ready-made collections, we believe in the power of handmade craftsmanship and the stories behind each stitch.'
+        };
+
+        const DEFAULT_CONTACT_INFO = {
+            instagramUrl: 'https://instagram.com/maison_e_viora',
+            instagramHandle: '@maison_e_viora',
+            email: 'info@maisonseviora.com',
+            facebookLabel: 'Maison_e_viora',
+            facebookUrl: '#'
+        };
+
+        // Live, shared state — populated by Firestore listeners below.
+        let products = [];
+        let siteContent = { ...DEFAULT_SITE_CONTENT };
+        let contactInfo = { ...DEFAULT_CONTACT_INFO };
+        // Admin password is stored only as a hash, never in plaintext.
+        let adminPasswordHash = DEFAULT_ADMIN_HASH;
+
+        // Cart & wishlist are per-visitor, so they stay in this browser's
+        // localStorage as a local cache — they were never meant to be shared.
+        let cart = JSON.parse(localStorage.getItem('mev_cart')) || [];
+        let wishlist = JSON.parse(localStorage.getItem('mev_wishlist')) || [];
+        let currentPage = 'home';
+        // The admin "logged in" flag is also kept per-browser/session.
+        let isAdmin = localStorage.getItem('mev_isAdmin') === 'true';
+        let editingId = null;
+        let selectedImageData = null;
+        let firestoreReady = false;
+
+        // Confirmation dialog state
+        let pendingConfirmation = null;
+
+        // ===== FIRESTORE: PRODUCTS (shared, real-time for every visitor) =====
+        function listenToProducts() {
+            db.collection('products').orderBy('order', 'asc')
+                .onSnapshot((snapshot) => {
+                    products = snapshot.docs.map(doc => {
+                        const data = doc.data();
+                        return { ...data, id: Number(doc.id) };
+                    });
+                    refreshProductViews();
+                }, (error) => {
+                    console.error('Firestore products listener error:', error);
+                    showNotification('⚠️ Could not connect to the database. Check your Firebase config.');
+                });
+        }
+
+        // Re-render whichever product views are currently on screen. Called
+        // automatically whenever Firestore data changes, for THIS visitor or
+        // for any other visitor/tab.
+        function refreshProductViews() {
+            renderFeaturedProducts();
+            if (currentPage === 'products') renderProductsPage();
+            if (currentPage === 'gallery') renderGallery();
+            if (currentPage === 'admin' && isAdmin) renderAdminPanel();
+        }
+
+        // One-time seed: if the "products" collection is empty (brand-new
+        // Firestore database), populate it with the starter catalog.
+        async function seedProductsIfEmpty() {
+            const snapshot = await db.collection('products').limit(1).get();
+            if (!snapshot.empty) return;
+            const batch = db.batch();
+            SEED_PRODUCTS.forEach((p, idx) => {
+                const id = Date.now() + idx;
+                const ref = db.collection('products').doc(String(id));
+                batch.set(ref, { ...p, order: idx });
+            });
+            await batch.commit();
+        }
+
+        // ===== FIRESTORE: SITE SETTINGS (hero text, contact info, password) =====
+        function listenToSettings() {
+            db.collection('settings').doc('site').onSnapshot((doc) => {
+                const data = doc.data();
+                if (!data) return;
+                if (data.siteContent) siteContent = { ...DEFAULT_SITE_CONTENT, ...data.siteContent };
+                if (data.contactInfo) contactInfo = { ...DEFAULT_CONTACT_INFO, ...data.contactInfo };
+                if (data.adminPasswordHash) adminPasswordHash = data.adminPasswordHash;
+                renderHomeContent();
+                renderContactContent();
+                if (currentPage === 'adminSettings') populateSettingsForms();
+            }, (error) => {
+                console.error('Firestore settings listener error:', error);
+            });
+        }
+
+        async function seedSettingsIfMissing() {
+            const ref = db.collection('settings').doc('site');
+            const doc = await ref.get();
+            if (doc.exists) return;
+            await ref.set({
+                siteContent: DEFAULT_SITE_CONTENT,
+                contactInfo: DEFAULT_CONTACT_INFO,
+                adminPasswordHash: DEFAULT_ADMIN_HASH
+            });
+        }
+
+        async function initDatabase() {
+            if (!firebaseReady || !db) {
+                showNotification('⚠️ Database unavailable — check the Firebase setup (see console for details).');
+                return;
+            }
+            try {
+                await seedProductsIfEmpty();
+                await seedSettingsIfMissing();
+            } catch (error) {
+                console.error('Firestore seeding error:', error);
+                showNotification('⚠️ Could not reach the database. Check your Firebase config in the code.');
+            }
+            listenToProducts();
+            listenToSettings();
+            firestoreReady = true;
+        }
+
+        // ===== LOCAL (per-visitor) PERSISTENCE — cart & wishlist only =====
+        function saveData() {
+            localStorage.setItem('mev_cart', JSON.stringify(cart));
+            localStorage.setItem('mev_wishlist', JSON.stringify(wishlist));
+        }
+
+        function saveSiteContent() {
+            db.collection('settings').doc('site').set({ siteContent }, { merge: true })
+                .catch(err => showNotification('❌ Could not save: ' + err.message));
+        }
+
+        function saveContactInfo() {
+            db.collection('settings').doc('site').set({ contactInfo }, { merge: true })
+                .catch(err => showNotification('❌ Could not save: ' + err.message));
+        }
+
+        // ===== DYNAMIC CONTENT RENDERING =====
+        function renderHomeContent() {
+            document.getElementById('heroTitle').textContent = siteContent.heroTitle;
+            document.getElementById('heroTagline').textContent = siteContent.heroTagline;
+            document.getElementById('heroSubtitle').textContent = siteContent.heroSubtitle;
+            document.getElementById('aboutText1').textContent = siteContent.aboutText1;
+            document.getElementById('aboutText2').textContent = siteContent.aboutText2;
+        }
+
+        function renderContactContent() {
+            document.querySelectorAll('.js-instagram-link').forEach(a => {
+                a.href = contactInfo.instagramUrl;
+                const textEl = a.querySelector('.js-instagram-text');
+                if (textEl) textEl.textContent = contactInfo.instagramHandle;
+            });
+            document.querySelectorAll('.js-email-link').forEach(a => {
+                a.href = 'mailto:' + contactInfo.email;
+                a.textContent = contactInfo.email;
+            });
+            document.querySelectorAll('.js-facebook-link').forEach(a => {
+                a.href = contactInfo.facebookUrl || '#';
+                a.textContent = contactInfo.facebookLabel || 'Maison_e_viora';
+            });
+        }
+
+        // ===== PAGE NAVIGATION =====
+        function showPage(page) {
+            if ((page === 'admin' || page === 'adminSettings') && !isAdmin) {
+                page = 'home';
+            }
+
+            currentPage = page;
+            document.querySelectorAll('.page').forEach(p => p.style.display = 'none');
+            document.getElementById(page + 'Page').style.display = 'block';
+
+            if (page === 'products') {
+                renderProductsPage();
+            } else if (page === 'gallery') {
+                renderGallery();
+            } else if (page === 'admin') {
+                renderAdminPanel();
+            } else if (page === 'adminSettings') {
+                populateSettingsForms();
+            } else if (page === 'home') {
+                renderFeaturedProducts();
+            }
+            window.scrollTo(0, 0);
+        }
+
+        function showAdminSettings() {
+            if (!isAdmin) return;
+            showPage('adminSettings');
+        }
+
+        function populateSettingsForms() {
+            document.getElementById('settingHeroTitle').value = siteContent.heroTitle;
+            document.getElementById('settingHeroTagline').value = siteContent.heroTagline;
+            document.getElementById('settingHeroSubtitle').value = siteContent.heroSubtitle;
+            document.getElementById('settingAboutText1').value = siteContent.aboutText1;
+            document.getElementById('settingAboutText2').value = siteContent.aboutText2;
+
+            document.getElementById('settingInstagramUrl').value = contactInfo.instagramUrl;
+            document.getElementById('settingInstagramHandle').value = contactInfo.instagramHandle;
+            document.getElementById('settingEmail').value = contactInfo.email;
+            document.getElementById('settingFacebookLabel').value = contactInfo.facebookLabel || '';
+            document.getElementById('settingFacebookUrl').value = contactInfo.facebookUrl || '';
+        }
+
+        function saveSiteContentForm(event) {
+            event.preventDefault();
+            if (!isAdmin) return;
+
+            siteContent.heroTitle = document.getElementById('settingHeroTitle').value;
+            siteContent.heroTagline = document.getElementById('settingHeroTagline').value;
+            siteContent.heroSubtitle = document.getElementById('settingHeroSubtitle').value;
+            siteContent.aboutText1 = document.getElementById('settingAboutText1').value;
+            siteContent.aboutText2 = document.getElementById('settingAboutText2').value;
+
+            saveSiteContent();
+            renderHomeContent();
+            showNotification('✅ Homepage text updated!');
+        }
+
+        function saveContactInfoForm(event) {
+            event.preventDefault();
+            if (!isAdmin) return;
+
+            contactInfo.instagramUrl = document.getElementById('settingInstagramUrl').value;
+            contactInfo.instagramHandle = document.getElementById('settingInstagramHandle').value;
+            contactInfo.email = document.getElementById('settingEmail').value;
+            contactInfo.facebookLabel = document.getElementById('settingFacebookLabel').value;
+            contactInfo.facebookUrl = document.getElementById('settingFacebookUrl').value;
+
+            saveContactInfo();
+            renderContactContent();
+            showNotification('✅ Contact & social info updated!');
+        }
+
+        // ===== PRODUCT RENDERING =====
+        function renderFeaturedProducts() {
+            const container = document.getElementById('featuredProducts');
+            let featured = products.filter(p => p.featured);
+            if (featured.length === 0) featured = products.slice(0, 3);
+            container.innerHTML = featured.map(p => createProductCard(p)).join('');
+        }
+
+        function renderProductsPage() {
+            renderCategoryButtons();
+            filterProducts();
+        }
+
+        function renderCategoryButtons() {
+            const categories = ['all', 'flowers', 'pouches', 'clothing', 'accessories', 'baby', 'custom'];
+            const buttons = document.getElementById('categoryButtons');
+            buttons.innerHTML = categories.map(cat =>
+                `<button class="cat-btn ${cat === 'all' ? 'active' : ''}" onclick="filterByCategory('${cat}')">${cat.charAt(0).toUpperCase() + cat.slice(1)}</button>`
+            ).join('');
+        }
+
+        let selectedCategory = 'all';
+        function filterByCategory(cat) {
+            selectedCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+            event.target.classList.add('active');
+            filterProducts();
+        }
+
+        function filterProducts() {
+            const search = document.getElementById('searchInput')?.value.toLowerCase() || '';
+            const minPrice = parseInt(document.getElementById('minPrice')?.value) || 500;
+            const maxPrice = parseInt(document.getElementById('maxPrice')?.value) || 5000;
+
+            document.getElementById('priceDisplay').textContent = `PKR ${minPrice} - PKR ${maxPrice}`;
+
+            const filtered = products.filter(p =>
+                p.name.toLowerCase().includes(search) &&
+                (selectedCategory === 'all' || p.category === selectedCategory) &&
+                p.price >= minPrice && p.price <= maxPrice
+            );
+
+            document.getElementById('productsGrid').innerHTML = filtered.length > 0
+                ? filtered.map(p => createProductCard(p)).join('')
+                : '<div class="empty-state">No products match your filters</div>';
+        }
+
+        function renderGallery() {
+            document.getElementById('galleryGrid').innerHTML = [...products].reverse().map(p =>
+                `<div style="border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08);">
+                    <img src="${p.image}" alt="${p.name}" style="width: 100%; height: 300px; object-fit: cover;">
+                    <div style="background-color: white; padding: 1.5rem;">
+                        <h4 style="font-weight: 700; color: var(--text); font-size: 14px;">${p.name}</h4>
+                        <p style="font-size: 12px; color: #666; margin-top: 0.5rem;">${p.category.charAt(0).toUpperCase() + p.category.slice(1)}</p>
+                    </div>
+                </div>`
+            ).join('');
+        }
+
+        function createProductCard(product) {
+            const inWishlist = wishlist.some(w => w.id === product.id);
+            return `
+                <div class="product-card">
+                    <div style="position: relative;">
+                        <img src="${product.image}" alt="${product.name}" class="product-image">
+                        <button class="icon-btn" style="position: absolute; top: 12px; right: 12px; background: rgba(255,255,255,0.95); width: 44px; height: 44px;" onclick="toggleWishlistItem(${product.id})">
+                            ${inWishlist ? '❤️' : '🤍'}
+                        </button>
+                        ${product.soldOut ? '<div style="position: absolute; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 18px; text-transform: uppercase;">Sold Out</div>' : ''}
+                    </div>
+                    <div class="product-info">
+                        <span class="product-badge">✨ Handmade</span>
+                        <h3 class="product-name">${product.name}</h3>
+                        <p class="product-description">${product.description}</p>
+                        ${product.videoUrl ? `<a href="${product.videoUrl}" target="_blank" rel="noopener" style="display: inline-block; margin-bottom: 0.75rem; font-size: 12px; color: var(--primary); font-weight: 600;">▶ Watch Video</a>` : ''}
+                        <div class="product-colors">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                ${product.colors.map((color, idx) =>
+                                    `<button type="button" class="color-btn ${idx === 0 ? 'active' : ''}" onclick="selectColor(${product.id}, '${color}')">${color}</button>`
+                                ).join('')}
+                            </div>
+                        </div>
+                        <div class="product-price">PKR ${product.price}</div>
+                        <div class="product-buttons">
+                            <button class="btn btn-primary" onclick="addToCart(${product.id})" ${product.soldOut ? 'disabled' : ''}>
+                                Add to Cart
+                            </button>
+                            <button class="btn btn-buy-now" onclick="buyNow(${product.id})" ${product.soldOut ? 'disabled' : ''}>
+                                Buy Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        let selectedColors = {};
+        function selectColor(productId, color) {
+            selectedColors[productId] = color;
+        }
+
+        // ===== CART FUNCTIONS =====
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            const color = selectedColors[productId] || product.colors[0];
+
+            const existingItem = cart.find(item => item.id === productId && item.color === color);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({ ...product, color, quantity: 1 });
+            }
+            saveData();
+            updateCartUI();
+            showNotification('Added to cart! ✨');
+        }
+
+        function buyNow(productId) {
+            const product = products.find(p => p.id === productId);
+            if (product && product.soldOut) return;
+            window.open(contactInfo.instagramUrl, '_blank', 'noopener,noreferrer');
+        }
+
+        function toggleCart() {
+            document.getElementById('cartSidebar').classList.toggle('open');
+        }
+
+        function updateCartUI() {
+            const badge = document.getElementById('cartBadge');
+            if (cart.length > 0) {
+                badge.style.display = 'flex';
+                badge.textContent = cart.length;
+            } else {
+                badge.style.display = 'none';
+            }
+
+            const container = document.getElementById('cartItems');
+            if (cart.length === 0) {
+                container.innerHTML = '<div class="empty-state">Your cart is empty</div>';
+            } else {
+                container.innerHTML = cart.map((item, idx) => `
+                    <div class="cart-item">
+                        <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+                        <div class="cart-item-details">
+                            <h4>${item.name}</h4>
+                            <p>Color: ${item.color}</p>
+                            <div class="cart-item-price">PKR ${item.price}</div>
+                            <div class="quantity-control">
+                                <button class="quantity-btn" onclick="updateQuantity(${idx}, -1)">−</button>
+                                <span>${item.quantity}</span>
+                                <button class="quantity-btn" onclick="updateQuantity(${idx}, 1)">+</button>
+                                <button class="quantity-btn" style="margin-left: auto;" onclick="removeFromCart(${idx})">🗑️</button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            document.getElementById('cartTotal').textContent = `PKR ${total}`;
+            document.getElementById('checkoutBtn').disabled = cart.length === 0;
+        }
+
+        function updateQuantity(idx, change) {
+            cart[idx].quantity += change;
+            if (cart[idx].quantity <= 0) removeFromCart(idx);
+            else {
+                saveData();
+                updateCartUI();
+            }
+        }
+
+        function removeFromCart(idx) {
+            cart.splice(idx, 1);
+            saveData();
+            updateCartUI();
+        }
+
+        function checkoutInstagram() {
+            if (cart.length === 0) return;
+            const orderText = cart.map(item =>
+                `${item.name} (${item.color}) - PKR ${item.price} x${item.quantity}`
+            ).join('\n');
+            const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+            const message = `Hello Maison_e_viora! I would like to order:\n\n${orderText}\n\nTotal: PKR ${total}`;
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(message).catch(() => {});
+            }
+
+            window.open(contactInfo.instagramUrl, '_blank', 'noopener,noreferrer');
+            cart = [];
+            saveData();
+            updateCartUI();
+            toggleCart();
+            showNotification('📋 Order copied! Paste it in a DM to us on Instagram 💌');
+        }
+
+        // ===== WISHLIST =====
+        function toggleWishlist() {
+            // Implementation for wishlist modal if needed
+        }
+
+        function toggleWishlistItem(productId) {
+            const product = products.find(p => p.id === productId);
+            const index = wishlist.findIndex(w => w.id === productId);
+            if (index > -1) {
+                wishlist.splice(index, 1);
+                showNotification('Removed from wishlist');
+            } else {
+                wishlist.push(product);
+                showNotification('Added to wishlist ❤️');
+            }
+            saveData();
+
+            const badge = document.getElementById('wishlistBadge');
+            if (wishlist.length > 0) {
+                badge.style.display = 'flex';
+                badge.textContent = wishlist.length;
+            } else {
+                badge.style.display = 'none';
+            }
+
+            // Re-render current page to update wishlist heart icons
+            if (currentPage === 'home') renderFeaturedProducts();
+            if (currentPage === 'products') filterProducts();
+            if (currentPage === 'gallery') renderGallery();
+        }
+
+        // ===== ADMIN AUTHENTICATION =====
+        function toggleAdminLogin() {
+            document.getElementById('adminLoginModal').classList.toggle('open');
+        }
+
+        function loginAdmin(event) {
+            event.preventDefault();
+            const password = document.getElementById('adminPassword').value;
+            if (simpleHash(password) === adminPasswordHash) {
+                isAdmin = true;
+                localStorage.setItem('mev_isAdmin', 'true');
+                toggleAdminLogin();
+                document.getElementById('adminPassword').value = '';
+                document.getElementById('adminToggle').style.display = 'none';
+                document.getElementById('adminLogout').style.display = 'flex';
+                showPage('admin');
+                showNotification('Admin login successful! 🔐');
+            } else {
+                showNotification('❌ Incorrect password');
+                document.getElementById('adminPassword').value = '';
+            }
+        }
+
+        function logoutAdmin() {
+            isAdmin = false;
+            localStorage.setItem('mev_isAdmin', 'false');
+            document.getElementById('adminToggle').style.display = 'flex';
+            document.getElementById('adminLogout').style.display = 'none';
+            showPage('home');
+            showNotification('Logged out');
+        }
+
+        function changeAdminPassword(event) {
+            event.preventDefault();
+            if (!isAdmin) return;
+
+            const current = document.getElementById('currentPassword').value;
+            const newPass = document.getElementById('newPassword').value;
+            const confirm = document.getElementById('confirmPassword').value;
+
+            if (simpleHash(current) !== adminPasswordHash) {
+                showNotification('❌ Current password incorrect');
+                return;
+            }
+
+            if (newPass !== confirm) {
+                showNotification('❌ New passwords do not match');
+                return;
+            }
+
+            if (newPass.length < 6) {
+                showNotification('❌ Password must be at least 6 characters');
+                return;
+            }
+
+            adminPasswordHash = simpleHash(newPass);
+            db.collection('settings').doc('site').set({ adminPasswordHash }, { merge: true })
+                .catch(err => showNotification('❌ Could not save new password: ' + err.message));
+            event.target.reset();
+            showNotification('✅ Password updated successfully!');
+            setTimeout(() => showPage('admin'), 2000);
+        }
+
+        // ===== ADMIN PANEL =====
+        function renderAdminPanel() {
+            if (!isAdmin) return;
+            document.getElementById('adminProductCount').textContent = products.length;
+            renderAdminStats();
+            renderAdminProductsGrid();
+        }
+
+        function renderAdminStats() {
+            const total = products.length;
+            const soldOut = products.filter(p => p.soldOut).length;
+            const available = total - soldOut;
+            const featuredCount = products.filter(p => p.featured).length;
+            const totalValue = products.reduce((sum, p) => sum + p.price, 0);
+
+            document.getElementById('adminStats').innerHTML = `
+                <div class="stat-card">
+                    <div class="stat-number">${total}</div>
+                    <div class="stat-label">Total Products</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${available}</div>
+                    <div class="stat-label">Available</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${soldOut}</div>
+                    <div class="stat-label">Sold Out</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">${featuredCount}</div>
+                    <div class="stat-label">Featured</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">PKR ${totalValue.toLocaleString()}</div>
+                    <div class="stat-label">Inventory Value</div>
+                </div>
+            `;
+        }
+
+        function renderAdminProductsGrid() {
+            const container = document.getElementById('adminProductsGrid');
+            if (products.length === 0) {
+                container.innerHTML = '<div class="empty-state" style="grid-column: 1/-1;">No products yet. Click "+ Add Product" to create your first product!</div>';
+                return;
+            }
+
+            container.innerHTML = products.map((p, idx) => `
+                <div class="product-card" style="display: flex; flex-direction: column;">
+                    <div style="position: relative; height: 250px; overflow: hidden;">
+                        <img src="${p.image}" alt="${p.name}" class="product-image" style="height: 100%; width: 100%; object-fit: cover;">
+                        ${p.soldOut ? '<div style="position: absolute; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 16px; text-transform: uppercase;">Sold Out</div>' : ''}
+                        ${p.featured ? '<div style="position: absolute; top: 12px; left: 12px; background: linear-gradient(135deg, var(--gold), #B8941F); color: white; padding: 4px 12px; border-radius: 20px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">⭐ Featured</div>' : ''}
+                    </div>
+                    <div class="product-info" style="flex: 1; display: flex; flex-direction: column;">
+                        <h3 class="product-name">${p.name}</h3>
+                        <p style="font-size: 12px; color: #666; margin-bottom: 0.5rem;">
+                            <strong>Category:</strong> ${p.category.charAt(0).toUpperCase() + p.category.slice(1)}
+                        </p>
+                        <p style="font-size: 12px; color: #666; margin-bottom: 0.5rem;">
+                            <strong>Colors:</strong> ${p.colors.join(', ')}
+                        </p>
+                        <div class="product-price">PKR ${p.price}</div>
+                        <p style="font-size: 12px; color: #666; flex: 1; margin-bottom: 1rem;">${p.description}</p>
+                        ${p.videoUrl ? `<a href="${p.videoUrl}" target="_blank" rel="noopener" style="display: inline-block; margin-bottom: 0.75rem; font-size: 12px; color: var(--primary); font-weight: 600;">▶ Watch Video</a>` : ''}
+                        <div style="display: flex; gap: 0.5rem;">
+                            <button class="admin-btn admin-btn-edit" onclick="editProductModal(${p.id})" style="flex: 1;">✏️ Edit</button>
+                            <button class="admin-btn admin-btn-delete" onclick="confirmDeleteProduct(${p.id}, '${p.name.replace(/'/g, "\\'")}')">🗑️ Delete</button>
+                        </div>
+                        <button class="admin-btn admin-btn-toggle" onclick="toggleSoldOut(${p.id})" style="width: 100%; margin-top: 0.5rem;">
+                            ${p.soldOut ? '✅ Back in Stock' : '⚠️ Mark Sold Out'}
+                        </button>
+                        <div class="admin-card-controls">
+                            <button class="admin-btn admin-btn-order" onclick="moveProduct(${p.id}, -1)" ${idx === 0 ? 'disabled' : ''} title="Move Up">▲</button>
+                            <button class="admin-btn admin-btn-order" onclick="moveProduct(${p.id}, 1)" ${idx === products.length - 1 ? 'disabled' : ''} title="Move Down">▼</button>
+                            <button class="admin-btn admin-btn-feature ${p.featured ? 'active' : ''}" onclick="toggleFeatured(${p.id})">
+                                ${p.featured ? '⭐ Featured' : '☆ Feature'}
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function moveProduct(id, direction) {
+            if (!isAdmin) return;
+            const idx = products.findIndex(p => p.id === id);
+            const newIdx = idx + direction;
+            if (newIdx < 0 || newIdx >= products.length) return;
+            const a = products[idx];
+            const b = products[newIdx];
+            const batch = db.batch();
+            batch.update(db.collection('products').doc(String(a.id)), { order: b.order });
+            batch.update(db.collection('products').doc(String(b.id)), { order: a.order });
+            batch.commit().catch(err => showNotification('❌ Could not reorder: ' + err.message));
+            // The Firestore listener will re-render automatically once the
+            // write is applied, so there's no need to update local state here.
+        }
+
+        function toggleFeatured(id) {
+            if (!isAdmin) return;
+            const product = products.find(p => p.id === id);
+            const newFeatured = !product.featured;
+            db.collection('products').doc(String(id)).update({ featured: newFeatured })
+                .then(() => showNotification(newFeatured ? '⭐ Marked as featured' : 'Removed from featured'))
+                .catch(err => showNotification('❌ Could not update: ' + err.message));
+        }
+
+        function showAddProductModal() {
+            if (!isAdmin) return;
+            editingId = null;
+            selectedImageData = null;
+            document.getElementById('productModalTitle').textContent = 'Add New Product';
+            document.getElementById('modalSubmitBtn').textContent = 'Add Product';
+            document.getElementById('modalProductName').value = '';
+            document.getElementById('modalProductCategory').value = 'flowers';
+            document.getElementById('modalProductPrice').value = '';
+            document.getElementById('modalProductColors').value = '';
+            document.getElementById('modalProductDescription').value = '';
+            document.getElementById('modalProductVideo').value = '';
+            document.getElementById('modalProductImage').value = '';
+            document.getElementById('modalProductFeatured').checked = false;
+            clearModalImagePreview();
+            document.getElementById('productModal').classList.add('open');
+        }
+
+        function closeProductModal() {
+            document.getElementById('productModal').classList.remove('open');
+            editingId = null;
+            selectedImageData = null;
+        }
+
+        function editProductModal(id) {
+            if (!isAdmin) return;
+            const product = products.find(p => p.id === id);
+            editingId = id;
+            selectedImageData = product.image;
+
+            document.getElementById('productModalTitle').textContent = 'Edit Product';
+            document.getElementById('modalSubmitBtn').textContent = 'Save Changes';
+            document.getElementById('modalProductName').value = product.name;
+            document.getElementById('modalProductCategory').value = product.category;
+            document.getElementById('modalProductPrice').value = product.price;
+            document.getElementById('modalProductColors').value = product.colors.join(', ');
+            document.getElementById('modalProductDescription').value = product.description;
+            document.getElementById('modalProductVideo').value = product.videoUrl || '';
+            document.getElementById('modalProductImage').value = '';
+            document.getElementById('modalProductFeatured').checked = !!product.featured;
+            showModalImagePreview(product.image);
+            document.getElementById('productModal').classList.add('open');
+        }
+
+        async function saveProduct(event) {
+            event.preventDefault();
+            if (!isAdmin) return;
+
+            if (!selectedImageData && !editingId) {
+                showNotification('❌ Please upload an image');
+                return;
+            }
+
+            const videoUrl = document.getElementById('modalProductVideo').value.trim();
+            const newProduct = {
+                name: document.getElementById('modalProductName').value,
+                category: document.getElementById('modalProductCategory').value,
+                price: parseInt(document.getElementById('modalProductPrice').value),
+                colors: document.getElementById('modalProductColors').value.split(',').map(c => c.trim()),
+                description: document.getElementById('modalProductDescription').value,
+                videoUrl: videoUrl,
+                image: selectedImageData || products.find(p => p.id === editingId).image,
+                featured: document.getElementById('modalProductFeatured').checked
+            };
+
+            // A Firestore document has a hard 1 MiB size limit. Large,
+            // uncompressed photos (as base64 text) can blow past that, so we
+            // warn early rather than let the save silently fail.
+            if (newProduct.image.length > 900000) {
+                showNotification('❌ Image is too large — please use a smaller/compressed photo (under ~650KB)');
+                return;
+            }
+
+            try {
+                if (editingId) {
+                    await db.collection('products').doc(String(editingId)).update(newProduct);
+                    showNotification('✅ Product updated successfully!');
+                } else {
+                    const maxOrder = products.reduce((max, p) => Math.max(max, p.order || 0), -1);
+                    const id = Date.now();
+                    newProduct.soldOut = false;
+                    newProduct.order = maxOrder + 1;
+                    await db.collection('products').doc(String(id)).set(newProduct);
+                    showNotification('✅ Product added successfully!');
+                }
+                closeProductModal();
+                editingId = null;
+                selectedImageData = null;
+            } catch (err) {
+                showNotification('❌ Could not save product: ' + err.message);
+            }
+        }
+
+        function deleteProduct(id) {
+            if (!isAdmin) return;
+            const product = products.find(p => p.id === id);
+            const productName = product ? product.name : 'Product';
+            db.collection('products').doc(String(id)).delete()
+                .then(() => showNotification(`✅ "${productName}" deleted successfully!`))
+                .catch(err => showNotification('❌ Could not delete: ' + err.message));
+        }
+
+        function toggleSoldOut(id) {
+            if (!isAdmin) return;
+            const product = products.find(p => p.id === id);
+            const newSoldOut = !product.soldOut;
+            db.collection('products').doc(String(id)).update({ soldOut: newSoldOut })
+                .then(() => showNotification(newSoldOut ? '⚠️ Marked as sold out' : '✅ Back in stock'))
+                .catch(err => showNotification('❌ Could not update: ' + err.message));
+        }
+
+        function confirmDeleteProduct(id, name) {
+            if (!isAdmin) return;
+            pendingConfirmation = { type: 'deleteProduct', id: id };
+            showConfirmation(
+                'Delete Product?',
+                `Are you sure you want to delete "${name}"? This cannot be undone.`
+            );
+        }
+
+        // ===== EXPORT / IMPORT =====
+        function exportData() {
+            if (!isAdmin) return;
+            const data = {
+                products,
+                siteContent,
+                contactInfo,
+                exportedAt: new Date().toISOString()
+            };
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `maison_e_viora_backup_${Date.now()}.json`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            URL.revokeObjectURL(url);
+            showNotification('✅ Data exported successfully!');
+        }
+
+        function triggerImport() {
+            if (!isAdmin) return;
+            document.getElementById('importFileInput').click();
+        }
+
+        function importData(event) {
+            if (!isAdmin) return;
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = async function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+
+                    if (data.products && Array.isArray(data.products)) {
+                        // Replace every product in Firestore with the imported set.
+                        const existing = await db.collection('products').get();
+                        let batch = db.batch();
+                        let opCount = 0;
+                        for (const doc of existing.docs) {
+                            batch.delete(doc.ref);
+                            opCount++;
+                            if (opCount === 450) { await batch.commit(); batch = db.batch(); opCount = 0; }
+                        }
+                        data.products.forEach((p, idx) => {
+                            const { id, ...rest } = p;
+                            const newId = id || (Date.now() + idx);
+                            batch.set(db.collection('products').doc(String(newId)), { ...rest, order: idx });
+                            opCount++;
+                        });
+                        await batch.commit();
+                    }
+
+                    const settingsUpdate = {};
+                    if (data.siteContent) settingsUpdate.siteContent = { ...siteContent, ...data.siteContent };
+                    if (data.contactInfo) settingsUpdate.contactInfo = { ...contactInfo, ...data.contactInfo };
+                    if (Object.keys(settingsUpdate).length > 0) {
+                        await db.collection('settings').doc('site').set(settingsUpdate, { merge: true });
+                    }
+
+                    showNotification('✅ Data imported successfully!');
+                } catch (err) {
+                    showNotification('❌ Invalid file format or database error');
+                }
+            };
+            reader.readAsText(file);
+            event.target.value = '';
+        }
+
+        // ===== IMAGE HANDLING =====
+        function previewModalImage() {
+            const file = document.getElementById('modalProductImage').files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                selectedImageData = e.target.result;
+                showModalImagePreview(selectedImageData);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function showModalImagePreview(imageData) {
+            const preview = document.getElementById('modalImagePreview');
+            const img = document.getElementById('modalPreviewImg');
+            img.src = imageData;
+            preview.style.display = 'block';
+        }
+
+        function clearModalImagePreview() {
+            document.getElementById('modalImagePreview').style.display = 'none';
+            document.getElementById('modalProductImage').value = '';
+        }
+
+        // ===== CONFIRMATION DIALOG =====
+        function showConfirmation(title, message) {
+            document.getElementById('confirmTitle').textContent = title;
+            document.getElementById('confirmMessage').textContent = message;
+            document.getElementById('confirmationDialog').style.display = 'flex';
+        }
+
+        function closeConfirmation() {
+            document.getElementById('confirmationDialog').style.display = 'none';
+            pendingConfirmation = null;
+        }
+
+        function executeConfirmation() {
+            if (pendingConfirmation) {
+                if (pendingConfirmation.type === 'deleteProduct') {
+                    deleteProduct(pendingConfirmation.id);
+                }
+            }
+            closeConfirmation();
+        }
+
+        // ===== UTILITIES =====
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = 'position: fixed; top: 20px; right: 20px; background: linear-gradient(135deg, #8B7355, #D4A574); color: white; padding: 1rem 2rem; border-radius: 10px; z-index: 999; box-shadow: 0 4px 12px rgba(139,115,85,0.4); animation: slideUp 0.4s ease; max-width: 300px;';
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            setTimeout(() => {
+                notification.style.opacity = '0';
+                notification.style.transition = 'opacity 0.3s ease';
+                setTimeout(() => notification.remove(), 300);
+            }, 3000);
+        }
+
+        function sendMessage(event) {
+            event.preventDefault();
+            showNotification('✅ Message sent! We\'ll get back to you soon');
+            event.target.reset();
+        }
+
+        // ===== INITIALIZATION =====
+        document.getElementById('footerYear').textContent = new Date().getFullYear();
+        renderHomeContent();
+        renderContactContent();
+
+        if (isAdmin) {
+            document.getElementById('adminToggle').style.display = 'none';
+            document.getElementById('adminLogout').style.display = 'flex';
+        }
+
+        updateCartUI();
+        showPage('home');
+
+        // Connect to Firestore, seed it if it's brand new, and start listening
+        // for live updates so every visitor stays in sync automatically.
+        initDatabase();
+    </script>
+
+</body>
+</html>
